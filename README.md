@@ -8,7 +8,7 @@
 ## ❓ About This Project
 
 This repository contains **client-side code only** and is responsible for
-providing administrative capabilities. The dashboard communicates directly with the [Ditanyain Back-End](https://github.com/Ditanyain/ditanyain-backend) service.
+providing administrative capabilities. The dashboard communicates directly with the [Ditanyain Back-End](https://github.com/Ditanyain/open-backend) service.
 
 > ⚠️ **Repository Notice**  
 > This repository is a **sanitized copy** of the Ditanyain Dashboard codebase. Certain internal logic, configuration, and sensitive data have been modified or removed to **protect internal company information**.
